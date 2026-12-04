@@ -1,0 +1,14 @@
+Reference-based budgie figurines: original procedural 3D geometry and ceramic materials, made for this project from the user's supplied visual reference. No downloaded bird model is used in the current version.
+
+Wood Floor 051 and Fabric 037 by ambientCG, CC0 1.0 Universal.
+https://ambientcg.com/view?id=WoodFloor051
+https://ambientcg.com/view?id=Fabric037
+https://docs.ambientcg.com/license/
+Changes: neutralised Fabric037 colour for blue upholstery; maps scaled and reused in the room.
+
+Ocean window photograph: Unsplash, Unsplash License.
+Source image: https://images.unsplash.com/photo-1518837695005-2083093ee35b
+https://unsplash.com/license
+
+Three.js 0.170.0, including RoundedBoxGeometry and RoomEnvironment: MIT.
+See ../vendor/LICENSE.txt.
